@@ -1,0 +1,17 @@
+<div class = "filter">
+    <div id = "type">Рейтинг</div>
+    <form>
+        <div class = "checkbox">
+            <input type = "radio" name = "meal" (change)="OnFilterChange($event)" value="4.8">
+            <label for = "room"> От 4.8 и выше</label>
+        </div>
+        <div class = "checkbox">
+            <input type = "radio" name = "meal" (change)="OnFilterChange($event)" value="4.5">
+            <label for = "appartment"> От 4.5 и выше</label>
+        </div>
+        <div class = "checkbox">
+            <input type = "radio" name = "meal" (change)="OnFilterChange($event)" value="4">
+            <label for = "appartment"> От 4 и выше</label>
+        </div>
+    </form>
+</div>

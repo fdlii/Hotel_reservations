@@ -1,0 +1,10 @@
+<form class="Passport" [formGroup]="passportForm">
+    <p>Введите паспортные данные</p>
+        <input id="fio" type="text" placeholder="Фамилия Имя Отчество" formControlName="fullName">
+    <div class="other">
+        <input id="ser" type="text" placeholder="Серия и номер" formControlName="seriesAndNumber">
+        <input id="date" type="text" placeholder="Дата выдачи" onfocus="(this.type='date')" formControlName="gettingDate">
+    </div>
+    <span *ngIf="passportForm.get('fullName')?.errors?.['pattern'] || passportForm.get('seriesAndNumber')?.errors?.['pattern']">Некорректные данные</span>
+    <button type="submit" [disabled]="!passportForm.valid" (click)="goToPayment()">Перейти к оплате</button>
+</form>

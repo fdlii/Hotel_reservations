@@ -1,0 +1,15 @@
+<div class = "RoomCardComponent">
+    @if (room != null) {
+    <img src={{room.imageURL}} alt="">
+    <div class="info">
+        <div class="name">{{room.name}}</div>
+        <ul>
+            @for(item of room.features; track item){
+                <li>{{item}}</li>
+            }
+        </ul>
+        <div class="price">{{room.price}} ₽</div>
+        <button (click)="selectRoom()">Забронировать</button>
+    </div>
+    }
+</div>

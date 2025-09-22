@@ -1,0 +1,107 @@
+.Payment{
+    width: 623px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-self: center;
+    background-color: var(--block-color);
+    border-radius: 20px;
+    font-family: "Montserrat";
+}
+
+input{
+    background-color: var(--field-color);
+    color: var(--text-color);
+    border-radius: 20px;
+}
+
+p{
+    font-size: 32px;
+    text-align: center;
+}
+
+#fio{
+    font-size: 24px;
+    padding: 18px 15px;
+    width: 543px;
+    display: flex;
+    justify-self: center;
+    margin: 0px 20px;
+}
+
+.other{
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.other input{
+    position: relative;
+    font-size: 24px;
+    padding: 18px 15px;
+    width: 250px;
+}
+
+button{
+    display: flex;
+    justify-self: center;
+    padding: 16px 15px;
+    font-size: 24px;
+    background-color: var(--logoandbuttons-color);
+    color: var(--text-color);
+    border-radius: 20px;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+#ser{
+    margin-left: 20px;
+}
+
+#date{
+    margin-right: 20px;
+}
+
+#pay{
+    font-size: 24px;
+    text-align: start;
+    margin: 0px;
+    margin-left: 20px;
+}
+
+.price{
+    font-size: 32px;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.day{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.day input{
+    position: relative;
+    font-size: 24px;
+    padding: 18px 15px;
+    width: 250px;
+}
+
+#fif{
+    margin-left: 20px;
+}
+
+label{
+    position: relative;
+    font-size: 24px;
+    margin-left: 20px;
+}
+.error-message {
+    color: red;
+    font-size: 20px;
+    margin-top: 5px;
+    padding-left: 20px;
+  }

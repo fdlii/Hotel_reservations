@@ -1,0 +1,29 @@
+.Trip{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    background-color: var(--block-color);        
+    border-radius: 20px;
+    padding: 10px;
+    gap: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 24px;
+}
+
+button{
+    padding: 8px 10px;
+    border-radius: 20px;
+    background-color: var(--logoandbuttons-color);
+    color: var(--text-color);
+    width: fit-content;
+    font-size: 20px;
+}

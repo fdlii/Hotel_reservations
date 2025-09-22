@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+:root{
+    --back-color: #212121;
+    --block-color: #585858;
+    --text-color: #FFFFFF;
+    --logoandbuttons-color: #EC8337;
+    --field-color: #343434;
+}
+
+body{
+    background: var(--back-color);
+    color: var(--text-color);
+}

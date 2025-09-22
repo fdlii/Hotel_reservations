@@ -1,0 +1,60 @@
+<form [formGroup]="paymentForm">
+  <div class="Payment">
+    <p>Заполните данные</p>
+    <div class="day">
+      <div class="1">
+        <input type="date" id="fif" formControlName="datein" (change)="calculatePrice()" />
+        <label for="fif">Дата заезда</label>
+        <div *ngIf="paymentForm.get('datein')?.errors?.['required'] && paymentForm.get('datein')?.touched" 
+             class="error-message">
+          Пожалуйста, укажите дату заезда
+        </div>
+        <div *ngIf="dateError" class="error-message">
+          Дата заезда не может быть позднее даты выезда.
+        </div>
+      </div>
+      <div class="2">
+        <input type="date" id="fif2" formControlName="dateout" (change)="calculatePrice()" />
+        <label for="fif2">Дата выезда</label>
+        <div *ngIf="paymentForm.get('dateout')?.errors?.['required'] && paymentForm.get('dateout')?.touched" 
+             class="error-message">
+          Пожалуйста, укажите дату выезда
+        </div>
+      </div>
+    </div>
+    <input id="fio" type="text" formControlName="cardNumber" placeholder="Номер карты" />
+    <div *ngIf="paymentForm.get('cardNumber')?.errors?.['required'] && paymentForm.get('cardNumber')?.touched" 
+         class="error-message">
+      Номер карты обязателен
+    </div>
+    <div *ngIf="paymentForm.get('cardNumber')?.errors?.['pattern']" class="error-message">
+      Номер карты должен состоять из 16 цифр
+    </div>
+    
+    <div class="other">
+      <input id="ser" type="text" formControlName="cardExpiry" placeholder="Срок действия (MM/YY)" />
+      <input id="date" type="text" formControlName="cardCvc" placeholder="CVC" />
+    </div>
+    
+    <div *ngIf="paymentForm.get('cardExpiry')?.errors?.['required'] && paymentForm.get('cardExpiry')?.touched" 
+         class="error-message">
+      Срок действия обязателен
+    </div>
+    <div *ngIf="paymentForm.get('cardExpiry')?.errors?.['pattern']" class="error-message">
+      Введите срок действия в формате MM/YY
+    </div>
+    
+    <div *ngIf="paymentForm.get('cardCvc')?.errors?.['required'] && paymentForm.get('cardCvc')?.touched" 
+         class="error-message">
+      CVC обязателен
+    </div>
+    <div *ngIf="paymentForm.get('cardCvc')?.errors?.['pattern']" class="error-message">
+      CVC должен состоять из 3 цифр
+    </div>
+    
+    <p id="pay">К оплате:</p>
+    <div class="price">{{ price || 0 }} рублей</div>
+  </div>
+  <button type="submit" (click)="returnToMain()" 
+          [disabled]="dateError || paymentForm.invalid">Оплатить</button>
+</form>

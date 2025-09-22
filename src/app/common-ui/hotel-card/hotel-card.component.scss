@@ -1,0 +1,89 @@
+.HotelCardComponent {
+    background-color: var(--back-color);
+    display: flex;
+    border: 1px solid var(--text-color);
+    width: 1147px;
+    height: min-content;
+    border-radius: 20px;
+    align-items: center; /* Выравнивает элементы по вертикали */
+}
+
+.image img {
+    width: 300px;
+    height: 170px;
+    display: flex;
+    margin: 15px 15px 15px 16px;
+    border-radius: 20px;
+}
+
+.info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Равномерно распределяет элементы по высоте */
+    padding: 15px; /* Добавляем внутренний отступ для лучшего выравнивания */
+    gap: 30px;
+    width: 100%;
+}
+
+.name {
+    font-size: 28px;
+}
+
+.Price {
+    display: flex;
+    flex-direction: column; /* Располагаем элементы по вертикали */
+    align-items: center; /* Выравниваем элементы по центру по горизонтали */
+    gap: 5px;
+    padding: 15px; /* Внутренние отступы */
+    width: 100%;
+}
+
+.verticalLine {
+    border-left: 2px solid var(--block-color);
+    height: 80%; /* Заставляет линию занимать всю высоту контейнера */
+}
+
+.rating{
+    color: green;
+    font-size: 24px;
+}
+
+.type{
+    font-size: 24px;
+}
+
+#rubles, #night, button {
+    display: flex; /* Устанавливаем Flexbox для дочерних элементов */
+    justify-content: center; /* Выравниваем текст по центру */
+    align-items: center; /* Выравниваем текст по центру */
+    margin: 0; /* Убираем внешние отступы */
+    text-align: center; /* Выравнивание текста */
+}
+
+#rubles{
+    display: flex;
+    font-size: 44px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+button{
+    margin: 0;
+    display: flex;
+    font-size: 28px;
+    justify-self: center;
+    background-color: var(--logoandbuttons-color);
+    color: var(--text-color);
+    padding: 12px 52px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+#night{
+    display: flex;
+    font-size: 32px;
+    justify-content: center;
+    margin: 0;
+    margin-bottom: 10px;
+}

@@ -1,0 +1,21 @@
+<div class="AdminPage">
+    <form class="add">
+        <p>Добавление комнаты</p>
+        <input name="hotelid" type="number" placeholder="ID отеля" [(ngModel)]="hotelID">
+        <input name="roomid" type="number" placeholder="ID комнаты" [(ngModel)]="room.id">
+        <input name="roomname" type="text" placeholder="Название комнаты" [(ngModel)]="room.name">
+        <input name="roomfeature1" type="text" placeholder="Особенность комнаты 1" [(ngModel)]="room.features[0]">
+        <input name="roomfeature2" type="text" placeholder="Особенность комнаты 2" [(ngModel)]="room.features[1]">
+        <input name="roomfeature3" type="text" placeholder="Особенность комнаты 3" [(ngModel)]="room.features[2]">
+        <input name="roomprice" type="number" placeholder="Цена комнаты" [(ngModel)]="room.price">
+        <input name="roomimage" type="text" placeholder="Ссылка на картинку" [(ngModel)]="room.imageURL">
+        <button (click)="onSubmit()">Добавить</button>
+    </form>
+    <form class="delete">
+        <p>Удаление комнаты</p>
+        <input name="hotelid" type="text" placeholder="ID отеля" [(ngModel)]="hotelID">
+        <input name="roomid" type="number" placeholder="ID комнаты" [(ngModel)]="roomID">
+        <button (click)="onDelete()">Удалить</button>
+    </form>
+</div>
+<button (click)="onLogout()">Выйти</button>

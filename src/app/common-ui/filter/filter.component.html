@@ -1,0 +1,27 @@
+<div class="filter">
+    <div id="type">Тип помещения</div>
+    <form>
+      <div class="checkbox">
+        <input
+          type="radio"
+          name="type"
+          value="Гостиница"
+          (change)="onFilterChange($event)"
+        />
+        <label for="room">Гостиница</label>
+      </div>
+      <div class="checkbox">
+        <input type="radio" name="type" value="Хостел" (change)="onFilterChange($event)" />
+        <label for="appartment">Хостел</label>
+      </div>
+      <div class="checkbox">
+        <input
+          type="radio"
+          name="type"
+          value="Апартаменты"
+          (change)="onFilterChange($event)"
+        />
+        <label for="appartment">Апартаменты</label>
+      </div>
+    </form>
+  </div>

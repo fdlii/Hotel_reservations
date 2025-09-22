@@ -1,0 +1,26 @@
+.filter{
+    background-color: var(--back-color);
+    border: 1px solid var(--text-color);
+    border-radius: 20px;
+    width: 320px;
+    height: 210px;
+}
+
+#type{
+    margin-top: 27px;
+    margin-left: 60px;
+    display: block;
+    font-weight: 700;
+}
+
+.checkbox{
+    margin-left: 60px;
+    margin-top: 10px;
+    float: left;
+    display: block;
+    width: 100%;
+}
+
+label{
+    margin-left: 5px;
+}

@@ -1,0 +1,20 @@
+<img src="assets/auth.webp" class="background">
+<div class="window">
+    <form class="data" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <input class="login" placeholder="Почта" formControlName="login">
+        <span class="form-help-text"
+            *ngIf="loginForm.get('login')?.hasError('required') && loginForm.get('login')?.touched || loginForm.get('login')?.hasError('email')">
+        <span *ngIf="loginForm.get('login')?.errors?.['required']">Логин не может быть пустым</span>
+        <span *ngIf="loginForm.get('login')?.errors?.['email']">Некорректный логин</span>
+        </span>
+        <input class="password" type = "password"placeholder="Пароль" formControlName="password">
+        <span class="form-help-text"
+        *ngIf="loginForm.get('password')?.hasError('required') && loginForm.get('password')?.touched || loginForm.get('password')?.hasError('minlength')">
+            <span *ngIf="loginForm.get('password')?.errors?.['required']">Пароль не может быть пустым</span>
+            <span *ngIf="loginForm.get('password')?.errors?.['minlength']">Минимум 8 символов</span>
+        </span>
+        <input class="passwordconfirm" type = "password" placeholder="Повторите пароль" formControlName="passwordconfirm">
+        <button type="submit" [disabled]="!loginForm.valid">Зарегистрироваться</button>
+    </form>
+    <p>Есть аккаунт? <a routerLink="" routerLinkActive="active">Войти</a></p>
+</div>

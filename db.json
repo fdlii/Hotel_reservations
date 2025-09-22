@@ -1,0 +1,259 @@
+{
+  "users": [
+    {
+      "login": "login@111",
+      "password": "password",
+      "id": "724e",
+      "adminstatus": false,
+      "trips": [
+        {
+          "hotelID": "2",
+          "roomID": 2,
+          "checkIn": "2024-12-26",
+          "checkOut": "2024-12-27",
+          "price": 17000
+        },
+        {
+          "hotelID": "1",
+          "roomID": 1,
+          "checkIn": "2025-05-13",
+          "checkOut": "2025-05-14",
+          "price": 8000
+        },
+        {
+          "hotelID": "2",
+          "roomID": 1,
+          "checkIn": "2025-06-04",
+          "checkOut": "2025-06-05",
+          "price": 14500
+        }
+      ]
+    },
+    {
+      "id": "f659",
+      "login": "ngusev376@gmail.com",
+      "password": "password",
+      "adminstatus": false,
+      "trips": [
+        {
+          "hotelID": "2",
+          "roomID": 1,
+          "checkIn": "2024-12-24",
+          "checkOut": "2024-12-25",
+          "price": 14500
+        },
+        {
+          "hotelID": "1",
+          "roomID": 2,
+          "checkIn": "2024-12-24",
+          "checkOut": "2024-12-25",
+          "price": 12000
+        },
+        {
+          "hotelID": "1",
+          "roomID": 2,
+          "checkIn": "2024-12-24",
+          "checkOut": "2025-01-03",
+          "price": 120000
+        }
+      ]
+    },
+    {
+      "id": "b3d2",
+      "login": "admin@admin.com",
+      "password": "password",
+      "adminstatus": true
+    },
+    {
+      "id": "bebc",
+      "login": "ng@ng.com",
+      "password": "password",
+      "trips": []
+    }
+  ],
+  "hotels": [
+    {
+      "id": "1",
+      "name": "Отель Мандарин",
+      "price": 8000,
+      "rating": 4.4,
+      "type": "Гостиница",
+      "imageURL": "assets/1.webp",
+      "rooms": [
+        {
+          "id": 1,
+          "name": "Стандартный номер с одной двуспальной кроватью",
+          "features": [
+            "Балкон",
+            "Wi-Fi",
+            "Душевая"
+          ],
+          "price": 8000,
+          "imageURL": "assets/room1.webp"
+        },
+        {
+          "id": 2,
+          "name": "Люксовый номер с двумя двустпальными кроватями",
+          "features": [
+            "Wi-Fi",
+            "Спутниковое телевидение",
+            "Ванная комната"
+          ],
+          "price": 12000,
+          "imageURL": "assets/room2.webp"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Рэдиссон Блу Резорт",
+      "price": 14500,
+      "rating": 4.6,
+      "type": "Апартаменты",
+      "imageURL": "assets/2.webp",
+      "rooms": [
+        {
+          "id": 1,
+          "name": "Стандартный номер с одной двуспальной кроватью",
+          "features": [
+            "Балкон",
+            "Wi-Fi",
+            "Душевая"
+          ],
+          "price": 14500,
+          "imageURL": "assets/room3.webp"
+        },
+        {
+          "id": 2,
+          "name": "Люксовый номер с двумя двустпальными кроватями",
+          "features": [
+            "Wi-Fi",
+            "Спутниковое телевидение",
+            "Ванная комната"
+          ],
+          "price": 17000,
+          "imageURL": "assets/room4.webp"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Azimut Hostel",
+      "price": 8500,
+      "rating": 4.2,
+      "type": "Хостел",
+      "imageURL": "assets/3.webp",
+      "rooms": [
+        {
+          "id": 1,
+          "name": "Стандартный номер на двоих человек",
+          "features": [
+            "Стол",
+            "Двухярусная кровать",
+            "Телевизор"
+          ],
+          "price": 5000,
+          "imageURL": "assets/azimut2.webp"
+        },
+        {
+          "id": 2,
+          "name": "Номер комфорт+ для пар",
+          "features": [
+            "Wi-Fi",
+            "Спутниковое телевидение",
+            "Ванная комната"
+          ],
+          "price": 6500,
+          "imageURL": "assets/azimut1.webp"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Гранд Отель Европа",
+      "price": 20000,
+      "rating": 4.8,
+      "type": "Апартаменты",
+      "imageURL": "assets/4.webp",
+      "rooms": [
+        {
+          "id": 1,
+          "name": "Стандартный номер с одной двуспальной кроватью",
+          "features": [
+            "Телевизор",
+            "Wi-Fi",
+            "Душевая"
+          ],
+          "price": 13500,
+          "imageURL": "assets/europe1.webp"
+        },
+        {
+          "id": 2,
+          "name": "Премиальный номер в ретро-стиле с одной двуспальной кроватью",
+          "features": [
+            "Wi-Fi",
+            "Спутниковое телевидение",
+            "Джакузи",
+            "Мини-бар"
+          ],
+          "price": 17000,
+          "imageURL": "assets/europe2.webp"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Гостиница Космос",
+      "price": 7000,
+      "rating": 4,
+      "type": "Гостиница",
+      "imageURL": "assets/5.webp",
+      "rooms": []
+    },
+    {
+      "id": "6",
+      "name": "Rixos Krasnaya Polyana",
+      "price": 18000,
+      "rating": 4.7,
+      "type": "Хостел",
+      "imageURL": "assets/6.webp",
+      "rooms": []
+    },
+    {
+      "id": "7",
+      "name": "Отель Националь",
+      "price": 25000,
+      "rating": 4.9,
+      "type": "Апартаменты",
+      "imageURL": "assets/7.jpg",
+      "rooms": []
+    },
+    {
+      "id": "8",
+      "name": "Marriott Grand Hostel",
+      "price": 16500,
+      "rating": 4.5,
+      "type": "Гостиница",
+      "imageURL": "assets/8.webp",
+      "rooms": []
+    },
+    {
+      "id": "9",
+      "name": "Pullman Centre",
+      "price": 14000,
+      "rating": 4.4,
+      "type": "Гостиница",
+      "imageURL": "assets/9.webp",
+      "rooms": []
+    },
+    {
+      "id": "10",
+      "name": "Swissotel Красные Холмы",
+      "price": 22000,
+      "rating": 4.8,
+      "type": "Апартаменты",
+      "imageURL": "assets/10.webp",
+      "rooms": []
+    }
+  ]
+}

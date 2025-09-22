@@ -1,0 +1,55 @@
+.HeadComponent {
+    background-color: var(--block-color);
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 26px;
+    margin-bottom: 30px;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+a:active, a:hover {
+    text-decoration: underline;
+}
+
+#title {
+    color: var(--logoandbuttons-color);
+    margin-left: 25px;
+    position: relative;
+    text-align: center;
+    font-size: 36px;
+    font-family: "Montagu Slab";
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+li {
+    margin: 0 20px;
+    font-family: "Montserrat";
+    font-size: 24px;
+}
+
+#login {
+    font-size: 32px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 16px;
+}

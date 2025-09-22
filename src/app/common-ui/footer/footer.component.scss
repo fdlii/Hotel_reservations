@@ -1,0 +1,62 @@
+.FooterComponent {
+    background-color: var(--block-color);
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: space-between;
+    height: 250px;
+    padding: 20px;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+a:active, a:hover {
+    text-decoration: underline;
+}
+
+figcaption {
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 38px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 60px;
+    height: 100%;
+    text-align: center;
+}
+
+li {
+    font-size: 24px;
+    font-family: "Montserrat";
+}
+
+.copyright {
+    margin-right: 70px;
+    align-self: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#journal {
+    display: flex;
+}

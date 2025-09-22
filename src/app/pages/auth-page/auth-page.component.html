@@ -1,0 +1,21 @@
+<img src="assets/register.jfif" class="background">
+<div class="window">
+    <form class="data" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <input class="login" placeholder="Почта" formControlName="login">
+        <span class="form-help-text"
+            *ngIf="loginForm.get('login')?.hasError('required') && loginForm.get('login')?.touched || loginForm.get('login')?.hasError('email')">
+        <span *ngIf="loginForm.get('login')?.errors?.['required']">Логин не может быть пустым</span>
+        <span *ngIf="loginForm.get('login')?.errors?.['email']">Некорректный логин</span>
+        </span>
+        <input class="password" type="password" placeholder="Пароль" formControlName="password">
+        <span class="form-help-text"
+        *ngIf="loginForm.get('password')?.hasError('required') && loginForm.get('password')?.touched || loginForm.get('password')?.hasError('minlength')">
+            <span *ngIf="loginForm.get('password')?.errors?.['required']">Пароль не может быть пустым</span>
+            <span *ngIf="loginForm.get('password')?.errors?.['minlength']">Минимум 8 символов</span>
+        </span>
+        <div class="button-container">
+            <button type="submit" [disabled]="!loginForm.valid">Войти</button>
+            <p>Нет аккаунта? <a routerLink="/register" routerLinkActive="active">Зарегистрироваться</a></p>
+        </div>
+    </form>
+</div>

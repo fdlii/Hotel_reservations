@@ -1,0 +1,17 @@
+<div class = "HotelCardComponent">
+    <div class = "image">
+        <img src = "{{hotel.imageURL}}" alt="">
+    </div>
+    <div class = "info">
+        <div class = "name">{{hotel.name}}</div>
+        <div class = "rating">{{hotel.rating}}</div>
+        <div class = "type">{{hotel.type}}</div>
+    </div>
+    <div class="verticalLine">
+      </div>
+    <div class = "Price">
+            <p id = "rubles">{{hotel.price}} ₽</p>
+            <p id = "night">за 1 ночь</p>
+            <button (click)="selectHotel()">Выбрать</button>
+    </div>
+</div>

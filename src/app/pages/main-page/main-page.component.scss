@@ -1,0 +1,38 @@
+.Main{
+    display: flex;
+    gap: 29px;
+    margin: 0px;
+    justify-content: center;
+}
+
+.Hotel{
+    padding: 30px 32px;
+    background-color: var(--block-color);
+    border-radius: 20px;
+    width: min-content;
+    height: min-content;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.Filter{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Inter';
+    font-size: 24px;
+    padding: 20px;
+    background-color: var(--block-color);
+    border-radius: 20px;
+    align-items: center;
+    gap: 10px;
+}
+
+button{
+    padding: 10px 20px;
+    align-self: center;
+    background-color: var(--logoandbuttons-color);
+    color: white;
+    border-radius: 20px;
+    font-size: 20px;
+}

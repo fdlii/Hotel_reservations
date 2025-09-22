@@ -1,0 +1,55 @@
+.RoomCardComponent{
+    display: flex;
+    justify-self: center;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    padding: 30px 28px;
+    background-color: var(--block-color);
+    border-radius: 20px;
+    width: 900px;
+}
+
+img{
+    border-radius: 20px;
+    border: 1px solid var(--text-color);
+    width: 400px;
+    height: 320px;
+}
+
+.info{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+button{
+    position: relative;
+    align-self: center;
+    width: fit-content;
+    display: flex;
+    font-size: 20px;
+    justify-self: center;
+    background-color: var(--logoandbuttons-color);
+    color: var(--text-color);
+    padding: 14px 18px;
+    border-radius: 20px;
+    margin-bottom: 28px;
+}
+
+.name{
+    font-size: 28px;
+    padding-left: 24px;
+}
+
+li{
+    font-size: 24px;
+}
+
+.price{
+    display: flex;
+    justify-content: center;
+    font-size: 32px;
+    width: 481px;
+}
